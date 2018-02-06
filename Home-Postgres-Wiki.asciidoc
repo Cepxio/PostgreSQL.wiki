@@ -1,0 +1,3 @@
+Welcome to the PostgreSQL wiki!
+
+Aqui encontraremos howtos, troubleshooting y demas cosas utiles
